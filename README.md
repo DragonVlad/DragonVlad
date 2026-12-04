@@ -16,4 +16,4 @@
 #### 📫 Связаться со мной
 * **Telegram:** [@Vlad_Gutich](https://t.me/Vlad_Gutich)
 * **Email:** vladgutic154@gmail.com
-* **LinkedIn:** [Vlad Gutich](www.linkedin.com/in/vlad-gutich)
+* **LinkedIn:** [Vlad Gutich](https://www.linkedin.com/in/vlad-gutich-4b402920a/)
